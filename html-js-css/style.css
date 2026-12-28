@@ -1,0 +1,29 @@
+* { box-sizing: border-box; margin: 0; }
+body { font-family: "Segoe UI", system-ui, sans-serif; background: #f2f5f9; color: #1c2733; line-height: 1.5; }
+header { background: #0f3557; color: #fff; padding: 24px 16px 0; text-align: center; }
+h1 { font-size: 1.35rem; max-width: 760px; margin: 0 auto 6px; }
+h2 { font-size: 1.15rem; margin-bottom: 12px; }
+nav { margin-top: 16px; display: flex; justify-content: center; gap: 4px; flex-wrap: wrap; }
+button { font: inherit; padding: 8px 18px; border: 1px solid #b8c4d1; background: #fff; border-radius: 6px; cursor: pointer; }
+nav button { background: transparent; color: #fff; border: 0; border-radius: 6px 6px 0 0; }
+nav button.aktif { background: #f2f5f9; color: #0f3557; font-weight: 600; }
+button.utama { background: #1565c0; border-color: #1565c0; color: #fff; }
+main { max-width: 960px; margin: 0 auto; padding: 20px 16px; }
+#cari { width: 100%; padding: 10px 12px; font: inherit; border: 1px solid #b8c4d1; border-radius: 6px; margin-bottom: 12px; }
+#daftar-gejala { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 8px; }
+label { display: flex; gap: 10px; align-items: flex-start; background: #fff; border: 1px solid #dde4ec; border-radius: 6px; padding: 10px; cursor: pointer; }
+label[hidden] { display: none; }
+label:has(input:checked) { border-color: #1565c0; background: #e8f1fc; }
+label input { margin-top: 5px; }
+.aksi { position: sticky; bottom: 0; background: #f2f5f9; padding: 12px 0; display: flex; gap: 8px; justify-content: flex-end; align-items: center; flex-wrap: wrap; }
+.aksi span { margin-right: auto; }
+.kartu { background: #fff; border-left: 5px solid; border-radius: 6px; padding: 14px 16px; margin: 12px 0; }
+.sukses { border-color: #2e7d32; }
+.peringatan { border-color: #ef6c00; }
+.gulir { overflow-x: auto; margin-top: 8px; }
+table { width: 100%; border-collapse: collapse; background: #fff; font-size: .9rem; }
+th, td { border: 1px solid #dde4ec; padding: 8px; text-align: left; vertical-align: top; }
+th { background: #e3eaf3; }
+.chip { display: inline-block; padding: 0 6px; margin: 2px; border-radius: 4px; background: #eceff1; }
+.chip.ya { background: #c8e6c9; font-weight: 600; }
+footer { text-align: center; font-size: .8rem; color: #5a6a7a; padding: 20px 16px; }
